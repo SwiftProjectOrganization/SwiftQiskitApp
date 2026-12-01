@@ -46,28 +46,6 @@ Prefer the `xcode-tools` MCP tools: `BuildProject`, `RunProject`, `RunAllTests`.
 | `SwiftQiskitApp` | Application | `com.robertgoedman.SwiftQiskitApp`; App Sandbox enabled, read-only user-selected file access |
 | `SwiftQiskitAppTests` | Unit Test Bundle | Swift `Testing` framework; 43 tests across 4 files |
 
-## File map (`SwiftQiskitApp/`)
-
-| File | Contents |
-|---|---|
-| `CircuitModel.swift` | `GateKind`, `PlacedGate`, `CircuitBuilder` — the model, no SwiftUI import |
-| `CircuitLayout.swift` | Pure geometry — turns `(column, qubit)` into points shared by the wire layer and the interactive gate layer |
-| `CircuitWiresView.swift` | Background `Canvas` layer: one horizontal wire per qubit, plus a vertical connector for any two-qubit gate |
-| `CircuitBuilderView.swift` | Regular-width (macOS/iPad) layout: palette, grid, and a results/measurement pane that hides below 672 pt; floating Liquid Glass bottom bar with the Qubits stepper and Clear/Results/Measure/Display |
-| `CompactBuilderView.swift` | iPhone-compact layout (`#if os(iOS)`): full-bleed grid + horizontal gate strip; Qubits stepper top-left, Clear/Results/Measure/Display top-right, each panel in a sheet |
-| `GatePaletteView.swift` | Gate buttons, grouped by category; arms a `GateKind`; `.sidebar` or `.strip` layout |
-| `CircuitGridView.swift` | The qubit-wire grid; tap-to-place and the CX two-tap state machine |
-| `GateTileView.swift` | `GateTileView` (a placed single-qubit tile, either qubit of a symmetric two-qubit rotation, a CX or CY control, CY's target as a boxed Y, or any qubit of a CZ), `CXTargetView` (CX's target only), `SwapMarkView` (SWAP's ×), `EmptyCellView` |
-| `ParameterPopover.swift` | θ slider for `.p/.rx/.ry/.rz/.rzz/.rxx/.ryy` tiles; `ControlsPopover` stepper for the control count of a CX, CY or CZ |
-| `ResultsView.swift` | Live state vector only |
-| `MeasurementView.swift` | Shots stepper, Measure button and histogram; reads `builder.shots`/`lastResult` |
-| `HistogramView.swift` | Bar chart of `SimulationResult` counts |
-| `BlochSphereView.swift` | 2D oblique-projection `Canvas` drawing of one `BlochVector` (from `SwiftQiskitViews`) |
-| `Bloch3DSphereView.swift` | Rotatable, perspective-projected 3D `Canvas` drawing of one `BlochVector`; drag to orbit the camera |
-| `BlochDisplayView.swift` | Final/Steps/Tensor/3D segmented view showing a grid, a column-by-column row of `BlochSphereView`s, a `TensorNetworkView` diagram of the circuit, or an orbitable `Bloch3DSphereView`; opened via the "Display" button |
-| `ContentView.swift` | Owns the `CircuitBuilder` and `armedGate` state; picks `CircuitBuilderView` vs. `CompactBuilderView` by size class on iOS |
-| `SwiftQiskitAppApp.swift` | `@main App`; sets a minimum/default window size on macOS |
-
 ## Architecture & data flow
 
 - `ContentView` owns the single source of truth: `@State private var builder = CircuitBuilder(...)`
@@ -131,23 +109,6 @@ Prefer the `xcode-tools` MCP tools: `BuildProject`, `RunProject`, `RunAllTests`.
 
 ## Testing
 
-- `SwiftQiskitAppTests/CircuitBuilderTests.swift` (30 tests) — Bell-state replay via
-  `buildCircuit()`, occupied/out-of-range placement rejection, qubit-count clamping and
-  gate-dropping on shrink, `updateTheta`, `clear`, `measure()` populating `lastResult`,
-  a qubit-count shrink discarding a prior measurement, and RZZ/RXX/RYY replay on non-adjacent
-  qubits checked against a directly built `QuantumCircuit` (RZZ also against the `cx;rz;cx`
-  identity), plus `updateTheta`/occupied-cell coverage for RZZ, and multi-control CX
-  (`addControl`/`removeLastControl` against `ccx`/`mcx`, rejections, shrink), palette Toffoli
-  placement and its rejections, CZ/CCZ/SWAP replay and placement rules, and CY replay (against `sdg;cx;s`), `mcy` controls and placement rules.
-- `SwiftQiskitAppTests/CircuitLayoutTests.swift` (3 tests) — pure `CircuitLayout` geometry:
-  center spacing, `wireY` agreement with `center`, `canvasSize` growth in each dimension.
-- `SwiftQiskitAppTests/BlochVectorTests.swift` (7 tests) — single-qubit Bloch coordinates for
-  `H`/`X`/`H+S`, the Bell state's maximally-entangled reduced vectors (`|r| == 0` on both
-  qubits), reduced-vector isolation between qubits, and `buildCircuit(throughColumn:)` prefix
-  replay.
-- `SwiftQiskitAppTests/Bloch3DProjectionTests.swift` (3 tests) — pure `Bloch3DProjection`
-  geometry: pole projection direction, near- vs far-hemisphere perspective scale, the
-  silhouette-scale formula.
 - Swift **`Testing`** framework (`import Testing`, `@Test`, `#expect`), not XCTest.
 - Run via `RunAllTests` or ⌘U under the `SwiftQiskitApp` scheme — all 43 tests are in its
   test plan (no scheme-switching gotcha, unlike the package).

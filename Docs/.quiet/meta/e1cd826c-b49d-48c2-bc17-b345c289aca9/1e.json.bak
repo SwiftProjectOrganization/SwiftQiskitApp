@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "items": {
+    "ba2e998f-0d08-52ac-aa0b-98fa2d7c024e": {
+      "created": [
+        1793144103,
+        1796056718823
+      ],
+      "modified": [
+        1793144103,
+        1796056718823
+      ],
+      "path": [
+        "SwiftQiskit as an external SPM.md",
+        1796056718823
+      ]
+    }
+  }
+}
