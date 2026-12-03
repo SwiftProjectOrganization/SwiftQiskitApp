@@ -76,7 +76,7 @@ Prefer the `xcode-tools` MCP tools: `BuildProject`, `RunProject`, `RunAllTests`.
   are this app's own views. Package `0.8.1` also ships public `BlochSphereView` and
   `Bloch3DView` in `SwiftQiskitViews`; the app's types of the same name take precedence
   where both are in scope (adopting or removing the duplicates is a roadmap item in
-  `Docs/Todo.md`). The 3D mode's camera math lives in `Bloch3DProjection`, a
+  `Todo.md`). The 3D mode's camera math lives in `Bloch3DProjection`, a
   pure struct pulled out of `Bloch3DSphereView` so its perspective projection is unit-testable
   (`Bloch3DProjectionTests.swift`) independent of the `Canvas`/`DragGesture` view code. The
   Tensor mode feeds `builder.buildCircuit()` straight into `TensorNetworkView(TensorNetwork(_:))`
@@ -99,7 +99,7 @@ Prefer the `xcode-tools` MCP tools: `BuildProject`, `RunProject`, `RunAllTests`.
 - **CX/CY/CZ qubit order:** a CX, CY or CZ `PlacedGate` (all `isControlled`) stores `qubits = controls + [target]`, target always last. A plain CX is `[c, t]`; extra controls are added via the popover on a control dot or the target (`addControl`/`removeLastControl`) and replay through `QuantumCircuit.mcx`. The palette's `GateKind.ccx` (Toffoli) is arming-only: three taps, and `place` stores it as a `.cx` with qubits `[c1, c2, t]` (CY: `cy`/`mcy`, added in package `0.7.0`; CZ: `cz`/`mcz`, which is symmetric, so the target is only a storage convention). SWAP is a plain symmetric two-qubit gate. Shrinking `qubitCount` drops the whole gate if any of its qubits no longer fits.
 - **`measure()` is probabilistic** — expect the histogram split to jitter between runs,
   not land on an exact ratio.
-- **No persistence, no undo, no drag-and-drop** — see `Docs/Todo.md` for the roadmap.
+- **No persistence, no undo, no drag-and-drop** — see `Todo.md` for the roadmap.
 - Style: 4-space indent, PascalCase types, camelCase members, no force unwrapping.
 - **Liquid Glass:** favor Liquid Glass materials wherever the UI supports them — e.g.
   `.glassEffect()`/`GlassEffectContainer` on floating or interactive surfaces (gate palette,
@@ -132,20 +132,20 @@ build on.
 ## Writing style
 
 The user prefers a sober writing style — plain, measured prose, no hype, no exclamation marks,
-no sales-pitch framing. Applies to prose written for this project: `INTRODUCTION.md` chapters,
+no sales-pitch framing. Applies to prose written for this project: `Introduction.md` chapters,
 `Docs/`, `README.md`, commit messages, and PR descriptions.
 
 ## Documentation index
 
 - `README.md` — project overview, getting started, features.
-- `INTRODUCTION.md` — a 27-chapter introduction to quantum computing (plus a Chapter 0 opener)
-  built on this app and the SwiftQiskit playgrounds; each chapter lives in `Docs/Introduction/`.
+- `Introduction.md` — a 27-chapter introduction to quantum computing (plus a Chapter 0 opener)
+  built on this app and the SwiftQiskit playgrounds; each chapter lives in `Docs/Introductions/`.
   Chapters run from qubits and gates through the named algorithms (Deutsch, Grover, the QFT,
   Shor, teleportation, error correction, the CHSH inequality, ...) and on to noise, tomography,
   and VQE;
-  `INTRODUCTION.md`'s own table is the single source of truth for each chapter's
+  `Introduction.md`'s own table is the single source of truth for each chapter's
   `stub`/`draft`/`done` status. Working on a chapter
-  starts by reading `Docs/Introduction/AUTHORING.md` (template, style rules, verification
+  starts by reading `Docs/Introductions/AUTHORING.md` (template, style rules, verification
   workflow) before touching the chapter file itself.
 - `Docs/Slides/` — Keynote (`.key`) decks accompanying the introduction chapters; file names
   carry the chapter number, except that `01-Introduction to Quantum Computing.key` belongs to
@@ -153,18 +153,13 @@ no sales-pitch framing. Applies to prose written for this project: `INTRODUCTION
   files — edit in Keynote, not as text.
 - `Docs/Q&A/` — more advanced background notes beyond the chapters' scope, one topic per
   Markdown file (currently `CliffordGates.md`). Same sober style as the chapters.
-- `Docs/Tutorial.md` — how to use the app (build/measure a Bell state, GHZ state, etc.).
-- `Docs/Help.md` — implementation reference, extension guide, troubleshooting.
-- `Docs/Todo.md` — status and roadmap.
+- `Tutorial.md` — how to use the app (build/measure a Bell state, GHZ state, etc.).
+- `Todo.md` — status and roadmap.
 - `Docs/SwiftQiskit as an external SPM.md` — record of replacing the local `../SwiftQiskit` path
   dependency with a version-tagged remote one (executed), so this app and `SwiftQiskitWalkDemo`
   can be open in Xcode at the same time; also documents the `SwiftQiskitCore` → `SwiftQiskit`
   rename and the removal of the package's duplicate `SwiftQiskitGUI` target, both done as part
   of the same change.
-- `Templates/README.md` — an Xcode project template ("Quantum Algorithm App") with a worked
-  quantum-walk example for starting a new algorithm-demo app (the `SwiftQiskit` package
-  dependency itself is a manual post-generation step, per that template's own README.md);
-  see `Docs/TemplatesPlan.md` for the design.
 - `../SwiftQiskit/CLAUDE.md`, `../SwiftQiskit/README.md` — the simulator itself: gate tables,
   Dirac notation. The playground pages live in `../SwiftQiskitPlaygrounds`. Consult these for anything about *what the gates compute*
   rather than *how the app is built*.

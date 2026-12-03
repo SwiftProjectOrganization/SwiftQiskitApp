@@ -6,6 +6,13 @@
         1793050497,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/19-ErrorCorrection.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1793050497,
         1796056718823
@@ -15,8 +22,8 @@
         1796057137946
       ],
       "path": [
-        "Introduction/19-ErrorCorrection.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     },
     "e2ce5f95-290b-5be1-af37-dc652c88ccea": {
@@ -29,8 +36,8 @@
         1796056718823
       ],
       "path": [
-        "Introduction/",
-        1796056718823
+        "Introductions/",
+        1796309240811
       ],
       "root_order": [
         "a2",

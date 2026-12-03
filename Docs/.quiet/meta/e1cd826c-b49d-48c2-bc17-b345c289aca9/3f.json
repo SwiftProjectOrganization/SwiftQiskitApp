@@ -6,6 +6,13 @@
         1793050497,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/11-TensorProducts.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1793050497,
         1796056718823
@@ -15,8 +22,8 @@
         1796057160821
       ],
       "path": [
-        "Introduction/11-TensorProducts.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     }
   }

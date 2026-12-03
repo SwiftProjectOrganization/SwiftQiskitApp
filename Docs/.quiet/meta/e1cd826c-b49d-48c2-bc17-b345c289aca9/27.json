@@ -6,6 +6,13 @@
         1793050497,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/15-Grover.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1793050497,
         1796056718823
@@ -15,14 +22,35 @@
         1796057126063
       ],
       "path": [
-        "Introduction/15-Grover.md",
-        1796056718823
+        null,
+        1796309240943
+      ]
+    },
+    "37a9e5eb-bd24-5cf2-8628-0dbc8ebb069e": {
+      "created": [
+        1796264472,
+        1796309240811
+      ],
+      "modified": [
+        1796264472,
+        1796309240811
+      ],
+      "path": [
+        "Introductions/19-ErrorCorrection.md",
+        1796309240811
       ]
     },
     "907fafed-2dc9-58fc-90ac-2802bf24c049": {
       "created": [
         1793143943,
         1796056718823
+      ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/AUTHORING.md"
+        },
+        1796309240943
       ],
       "modified": [
         1793143943,
@@ -33,8 +61,8 @@
         1796057046737
       ],
       "path": [
-        "Introduction/AUTHORING.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     }
   }

@@ -6,6 +6,13 @@
         1796044746,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/08-Interference.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1796044746,
         1796056718823
@@ -15,8 +22,8 @@
         1796056718937
       ],
       "path": [
-        "Introduction/08-Interference.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     }
   }

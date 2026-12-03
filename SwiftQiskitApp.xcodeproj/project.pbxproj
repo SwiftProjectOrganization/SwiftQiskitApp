@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		D4959350304EE8E6004855D2 /* INTRODUCTION.md in Resources */ = {isa = PBXBuildFile; fileRef = D495934F304EE8E6004855D2 /* INTRODUCTION.md */; };
+		D4959350304EE8E6004855D2 /* Introduction.md in Resources */ = {isa = PBXBuildFile; fileRef = D495934F304EE8E6004855D2 /* Introduction.md */; };
 		D4AF3DA7304BE7630078D4DF /* CLAUDE.md in Resources */ = {isa = PBXBuildFile; fileRef = D4AF3DA6304BE7630078D4DF /* CLAUDE.md */; };
 		D4AF3DA9304BE7760078D4DF /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D4AF3DA8304BE7760078D4DF /* README.md */; };
 		D4D88D5C306AFC9F00630AB5 /* SwiftQiskit in Frameworks */ = {isa = PBXBuildFile; productRef = D4D88D5B306AFC9F00630AB5 /* SwiftQiskit */; };
@@ -29,7 +29,7 @@
 		000000000000000000000120 /* SwiftQiskitApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftQiskitApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4094D08304A924500DAB212 /* SwiftQiskitAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftQiskitAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D47B483430A394BE00E361C8 /* 01-Introduction to Quantum Computing.key */ = {isa = PBXFileReference; lastKnownFileType = file; path = "01-Introduction to Quantum Computing.key"; sourceTree = "<group>"; };
-		D495934F304EE8E6004855D2 /* INTRODUCTION.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = INTRODUCTION.md; sourceTree = "<group>"; };
+		D495934F304EE8E6004855D2 /* Introduction.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Introduction.md; sourceTree = "<group>"; };
 		D495936E304EEBAA004855D2 /* AUTHORING.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AUTHORING.md; sourceTree = "<group>"; };
 		D495936F304EEBB0004855D2 /* 01-Setup.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "01-Setup.md"; sourceTree = "<group>"; };
 		D4959370304EEBB7004855D2 /* 02-ComplexAndMatrices.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "02-ComplexAndMatrices.md"; sourceTree = "<group>"; };
@@ -57,25 +57,12 @@
 		D4959386304EEC45004855D2 /* 24-Trotter.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "24-Trotter.md"; sourceTree = "<group>"; };
 		D4959387304EEC4C004855D2 /* 25-QuantumWalks.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "25-QuantumWalks.md"; sourceTree = "<group>"; };
 		D49593893050446C004855D2 /* 00-Introduction.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "00-Introduction.md"; sourceTree = "<group>"; };
-		D49D19C1305DA5CD001EBFF3 /* TemplatesPlan.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = TemplatesPlan.md; sourceTree = "<group>"; };
 		D4A4CDFB3098FD3800445921 /* 02-ComplexAndMatrices.key */ = {isa = PBXFileReference; lastKnownFileType = file; path = "02-ComplexAndMatrices.key"; sourceTree = "<group>"; };
 		D4A4CDFC3098FD3800445921 /* 03-Qubits.key */ = {isa = PBXFileReference; lastKnownFileType = file; path = "03-Qubits.key"; sourceTree = "<group>"; };
 		D4A4CDFD3098FD3800445921 /* 04-Dirac Notation.key */ = {isa = PBXFileReference; lastKnownFileType = file; path = "04-Dirac Notation.key"; sourceTree = "<group>"; };
-		D4A62F65305EED5E005247C5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		D4A62F66305EED60005247C5 /* install.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = install.sh; sourceTree = "<group>"; };
-		D4A62F67305EED72005247C5 /* TemplateInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = TemplateInfo.plist; sourceTree = "<group>"; };
-		D4A62F68305EED75005247C5 /* TemplateInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = TemplateInfo.plist; sourceTree = "<group>"; };
-		D4A62F69305EED80005247C5 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
-		D4A62F6A305EED86005247C5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		D4A62F6B305EED8B005247C5 /* AlgorithmModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgorithmModel.swift; sourceTree = "<group>"; };
-		D4A62F6C305EED9A005247C5 /* QuantumWalk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuantumWalk.swift; sourceTree = "<group>"; };
-		D4A62F6D305EED9E005247C5 /* DistributionChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistributionChartView.swift; sourceTree = "<group>"; };
-		D4A62F6E305EEDA6005247C5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		D4A62F6F305EEDAD005247C5 /* AlgorithmTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgorithmTests.swift; sourceTree = "<group>"; };
 		D4AF3DA6304BE7630078D4DF /* CLAUDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CLAUDE.md; sourceTree = "<group>"; };
 		D4AF3DA8304BE7760078D4DF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		D4AF3DAD304BE7E70078D4DF /* Tutorial.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Tutorial.md; sourceTree = "<group>"; };
-		D4AF3DAE304BE80B0078D4DF /* Help.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Help.md; sourceTree = "<group>"; };
 		D4AF3DAF304BE81B0078D4DF /* Todo.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Todo.md; sourceTree = "<group>"; };
 		D4C21240309B8EC7002894D4 /* 05-06-BlochSphere.key */ = {isa = PBXFileReference; lastKnownFileType = file; path = "05-06-BlochSphere.key"; sourceTree = "<group>"; };
 		D4D88DB9306F1D1800630AB5 /* 27-Epilogue.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "27-Epilogue.md"; sourceTree = "<group>"; };
@@ -120,15 +107,15 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				D495934F304EE8E6004855D2 /* INTRODUCTION.md */,
+				D495934F304EE8E6004855D2 /* Introduction.md */,
+				D4AF3DAD304BE7E70078D4DF /* Tutorial.md */,
+				D4AF3DAF304BE81B0078D4DF /* Todo.md */,
 				000000000000000000000010 /* SwiftQiskitApp */,
 				D4094D09304A924500DAB212 /* SwiftQiskitAppTests */,
 				D4AF3DA6304BE7630078D4DF /* CLAUDE.md */,
 				D4AF3DA8304BE7760078D4DF /* README.md */,
 				000000000000000000000020 /* Products */,
 				D4AF3DAC304BE7D50078D4DF /* Docs */,
-				D4A62F61305EED4B005247C5 /* Templates */,
-				D4D88CD630657F0500630AB5 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -141,7 +128,7 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		D495936D304EEB92004855D2 /* Introduction */ = {
+		D495936D304EEB92004855D2 /* Introductions */ = {
 			isa = PBXGroup;
 			children = (
 				D495936E304EEBAA004855D2 /* AUTHORING.md */,
@@ -174,7 +161,7 @@
 				D4D88DBA306F1D3900630AB5 /* 26-TensorDiagrams.md */,
 				D4D88DB9306F1D1800630AB5 /* 27-Epilogue.md */,
 			);
-			path = Introduction;
+			path = Introductions;
 			sourceTree = "<group>";
 		};
 		D4A4CDFF3098FD3800445921 /* Slides */ = {
@@ -189,67 +176,14 @@
 			path = Slides;
 			sourceTree = "<group>";
 		};
-		D4A62F61305EED4B005247C5 /* Templates */ = {
-			isa = PBXGroup;
-			children = (
-				D4A62F62305EED4D005247C5 /* SwiftQiskit */,
-				D4A62F65305EED5E005247C5 /* README.md */,
-				D4A62F66305EED60005247C5 /* install.sh */,
-			);
-			path = Templates;
-			sourceTree = "<group>";
-		};
-		D4A62F62305EED4D005247C5 /* SwiftQiskit */ = {
-			isa = PBXGroup;
-			children = (
-				D4A62F63305EED4F005247C5 /* Quantum Algorithm App.xctemplate */,
-				D4A62F64305EED50005247C5 /* Quantum Algorithm App Tests.xctemplate */,
-			);
-			path = SwiftQiskit;
-			sourceTree = "<group>";
-		};
-		D4A62F63305EED4F005247C5 /* Quantum Algorithm App.xctemplate */ = {
-			isa = PBXGroup;
-			children = (
-				D4A62F67305EED72005247C5 /* TemplateInfo.plist */,
-				D4A62F69305EED80005247C5 /* App.swift */,
-				D4A62F6A305EED86005247C5 /* ContentView.swift */,
-				D4A62F6B305EED8B005247C5 /* AlgorithmModel.swift */,
-				D4A62F6C305EED9A005247C5 /* QuantumWalk.swift */,
-				D4A62F6D305EED9E005247C5 /* DistributionChartView.swift */,
-				D4A62F6E305EEDA6005247C5 /* README.md */,
-			);
-			path = "Quantum Algorithm App.xctemplate";
-			sourceTree = "<group>";
-		};
-		D4A62F64305EED50005247C5 /* Quantum Algorithm App Tests.xctemplate */ = {
-			isa = PBXGroup;
-			children = (
-				D4A62F68305EED75005247C5 /* TemplateInfo.plist */,
-				D4A62F6F305EEDAD005247C5 /* AlgorithmTests.swift */,
-			);
-			path = "Quantum Algorithm App Tests.xctemplate";
-			sourceTree = "<group>";
-		};
 		D4AF3DAC304BE7D50078D4DF /* Docs */ = {
 			isa = PBXGroup;
 			children = (
 				D4C2109830AB4D96008C75CF /* Q&A */,
 				D4A4CDFF3098FD3800445921 /* Slides */,
-				D4AF3DAD304BE7E70078D4DF /* Tutorial.md */,
-				D4AF3DAE304BE80B0078D4DF /* Help.md */,
-				D4AF3DAF304BE81B0078D4DF /* Todo.md */,
-				D495936D304EEB92004855D2 /* Introduction */,
-				D49D19C1305DA5CD001EBFF3 /* TemplatesPlan.md */,
+				D495936D304EEB92004855D2 /* Introductions */,
 			);
 			path = Docs;
-			sourceTree = "<group>";
-		};
-		D4D88CD630657F0500630AB5 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -345,7 +279,7 @@
 		000000000000000140000000 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
-				D4959350304EE8E6004855D2 /* INTRODUCTION.md in Resources */,
+				D4959350304EE8E6004855D2 /* Introduction.md in Resources */,
 				D4AF3DA9304BE7760078D4DF /* README.md in Resources */,
 				D4AF3DA7304BE7630078D4DF /* CLAUDE.md in Resources */,
 			);

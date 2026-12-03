@@ -6,6 +6,13 @@
         1793143898,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/06-BlochSphere3D.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1793143898,
         1796056718823
@@ -15,8 +22,8 @@
         1796057081170
       ],
       "path": [
-        "Introduction/06-BlochSphere3D.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     }
   }

@@ -1,6 +1,34 @@
 {
   "v": 1,
   "items": {
+    "10641027-e3bf-52f9-80e0-9b36cf3221ff": {
+      "created": [
+        1796264472,
+        1796309240811
+      ],
+      "modified": [
+        1796264472,
+        1796309240811
+      ],
+      "path": [
+        "Introductions/15-Grover.md",
+        1796309240811
+      ]
+    },
+    "3a88bae8-a358-50a8-a93d-8d9cd802dc87": {
+      "created": [
+        1796264472,
+        1796309240811
+      ],
+      "modified": [
+        1796264472,
+        1796309240811
+      ],
+      "path": [
+        "Introductions/06-BlochSphere3D.md",
+        1796309240811
+      ]
+    },
     "572b1069-9073-5849-b6a4-c1ec6fe01fcd": {
       "created": [
         1790453853,
@@ -11,12 +39,12 @@
         1796056718823
       ],
       "order": [
-        "aR",
-        1796056718937
+        "a4V",
+        1796057191669
       ],
       "path": [
-        "Introduction/20-CHSH.md",
-        1796056718823
+        "IntroductionChapters/20-CHSH.md",
+        1796264043063
       ]
     },
     "72ae018d-28de-57f1-b4a3-39b0bc2db538": {
@@ -33,8 +61,8 @@
         1796057093208
       ],
       "path": [
-        "Introduction/05-BlochSphere2D.md",
-        1796056718823
+        "IntroductionChapters/05-BlochSphere2D.md",
+        1796264043063
       ]
     },
     "a344ab6a-d082-5471-90e2-3c6d92a73174": {
@@ -51,8 +79,8 @@
         1796057179530
       ],
       "path": [
-        "Introduction/23-VQE.md",
-        1796056718823
+        "IntroductionChapters/23-VQE.md",
+        1796264043063
       ]
     },
     "f134071c-12b3-5352-a833-2769f34a1901": {
@@ -69,8 +97,8 @@
         1796057059953
       ],
       "path": [
-        "Introduction/07-Gates.md",
-        1796056718823
+        "IntroductionChapters/07-Gates.md",
+        1796264043063
       ]
     }
   }

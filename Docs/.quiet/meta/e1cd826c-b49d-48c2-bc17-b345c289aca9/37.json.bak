@@ -10,9 +10,13 @@
         1796044746,
         1796056718823
       ],
+      "order": [
+        "a1",
+        1796056718937
+      ],
       "path": [
-        "Introduction/03-Qubits.md",
-        1796056718823
+        "IntroductionChapters/03-Qubits.md",
+        1796264043063
       ]
     }
   }

@@ -6,6 +6,13 @@
         1793116552,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/02-ComplexAndMatrices.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1793207968,
         1796056718823
@@ -15,8 +22,8 @@
         1796057062587
       ],
       "path": [
-        "Introduction/02-ComplexAndMatrices.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     }
   }

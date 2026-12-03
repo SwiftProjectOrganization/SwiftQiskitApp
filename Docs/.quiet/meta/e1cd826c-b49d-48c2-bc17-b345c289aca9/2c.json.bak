@@ -11,12 +11,26 @@
         1796056718823
       ],
       "order": [
-        "a0",
-        1796056718937
+        "aAV",
+        1796057053362
       ],
       "path": [
-        "Introduction/25-QuantumWalks.md",
-        1796056718823
+        "IntroductionChapters/25-QuantumWalks.md",
+        1796264043063
+      ]
+    },
+    "27562d93-819e-5e69-9abf-bedfd942e28e": {
+      "created": [
+        1796264472,
+        1796309240811
+      ],
+      "modified": [
+        1796264472,
+        1796309240811
+      ],
+      "path": [
+        "Introductions/05-BlochSphere2D.md",
+        1796309240811
       ]
     }
   }

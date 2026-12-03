@@ -6,6 +6,13 @@
         1790895243,
         1796056718823
       ],
+      "gone": [
+        {
+          "at": 1796309240,
+          "from": "IntroductionChapters/00-Introduction.md"
+        },
+        1796309240943
+      ],
       "modified": [
         1792857107,
         1796056718823
@@ -15,8 +22,8 @@
         1796057148329
       ],
       "path": [
-        "Introduction/00-Introduction.md",
-        1796056718823
+        null,
+        1796309240943
       ]
     }
   }

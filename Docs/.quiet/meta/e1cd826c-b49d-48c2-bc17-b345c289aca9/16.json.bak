@@ -1,6 +1,20 @@
 {
   "v": 1,
   "items": {
+    "8fb779c6-2570-5f37-bd97-90d842ba1c0d": {
+      "created": [
+        1796264472,
+        1796309240811
+      ],
+      "modified": [
+        1796264472,
+        1796309240811
+      ],
+      "path": [
+        "Introductions/27-Epilogue.md",
+        1796309240811
+      ]
+    },
     "acddc053-845f-5a39-9db2-95b9fa45bb56": {
       "created": [
         1796044746,
@@ -11,12 +25,12 @@
         1796056718823
       ],
       "order": [
-        "a4",
-        1796056718937
+        "a2V",
+        1796057068145
       ],
       "path": [
-        "Introduction/09-Measurement.md",
-        1796056718823
+        "IntroductionChapters/09-Measurement.md",
+        1796264043063
       ]
     }
   }

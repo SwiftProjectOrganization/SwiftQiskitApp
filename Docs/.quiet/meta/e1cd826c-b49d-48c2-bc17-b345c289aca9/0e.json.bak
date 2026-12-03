@@ -11,12 +11,12 @@
         1796056718823
       ],
       "order": [
-        "aP",
-        1796056718937
+        "aB",
+        1796057182947
       ],
       "path": [
-        "Introduction/26-TensorDiagrams.md",
-        1796056718823
+        "IntroductionChapters/26-TensorDiagrams.md",
+        1796264043063
       ]
     },
     "b5b77c67-8b6b-5f41-89b7-ba3fe3c34f77": {
@@ -33,8 +33,8 @@
         1796056718937
       ],
       "path": [
-        "Introduction/27-Epilogue.md",
-        1796056718823
+        "IntroductionChapters/27-Epilogue.md",
+        1796264043063
       ]
     }
   }

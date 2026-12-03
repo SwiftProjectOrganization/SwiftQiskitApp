@@ -1,6 +1,6 @@
 # SwiftQiskitApp
 
-SwiftQiskitApp contains a large set of introductory documents (see INTRODUCTION.md) which
+SwiftQiskitApp contains a large set of introductory documents (see Introduction.md) which
 are illustrated in an iOS/iPadOS/macOS based SwiftQiskitApp and supplemented by a set of Xcode playgrounds contained
 in SwiftQiskitPlaygrounds.
 
@@ -12,7 +12,7 @@ It is intended as a "get familiar" tool for playing around with quantum circuits
 
 [**SwiftQiskitPlaygrounds**](https://github.com/SwiftProjectOrganization/SwiftQiskitPlaygrounds) lets you go further by writing Swift code.
 
-At some point you might want to switch to e.g. Julia's Yao (see reference 5), or Qiskit, Cirq or PennyLane (see references 7 to 9), and potentially run the code on a quantum computer (see [Chapter 0](Docs/Introduction/00-Introduction.md)).
+At some point you might want to switch to e.g. Julia's Yao (see reference 5), or Qiskit, Cirq or PennyLane (see references 7 to 9), and potentially run the code on a quantum computer (see [Chapter 0](Docs/Introductions/00-Introduction.md)).
 
 > This app is a thin front end. All quantum simulation — state vectors, gates, measurement —
 > is implemented by the [SwiftQiskit](https://github.com/SwiftProjectOrganization/SwiftQiskit)
@@ -27,7 +27,7 @@ At some point you might want to switch to e.g. Julia's Yao (see reference 5), or
 - No local setup beyond that — Xcode resolves the `SwiftQiskit` package dependency from GitHub
   automatically. A checkout of
   [SwiftQiskitPlaygrounds](https://github.com/SwiftProjectOrganization/SwiftQiskitPlaygrounds) is only
-  needed if you want to browse its playground pages (see `Docs/Introduction/01-Setup.md`).
+  needed if you want to browse its playground pages (see `Docs/Introductions/01-Setup.md`).
 
 ## Getting started
 
@@ -35,7 +35,7 @@ At some point you might want to switch to e.g. Julia's Yao (see reference 5), or
 2. Pick a run destination — **My Mac**, or an iOS device/simulator.
 3. Run (⌘R). The app opens on an empty 2-qubit circuit.
 
-See [Docs/Tutorial.md](Docs/Tutorial.md) for a full walkthrough that builds and measures a
+See [Tutorial.md](Tutorial.md) for a full walkthrough that builds and measures a
 Bell state.
 
 ---
@@ -91,16 +91,13 @@ SwiftQiskitApp/
 │   ├── BlochVectorTests.swift
 │   └── Bloch3DProjectionTests.swift
 ├── Docs/
-│   ├── Introduction/
+│   ├── Introductions/
 │   ├── Slides/
 │   ├── Q&A/
-│   ├── Tutorial.md
-│   ├── Help.md
-│   ├── Todo.md
-│   ├── TemplatesPlan.md
 │   └── SwiftQiskit as an external SPM.md
-├── Templates/
-├── INTRODUCTION.md
+├── Introduction.md
+├── Tutorial.md
+├── Todo.md
 ├── README.md
 └── CLAUDE.md
 ```
@@ -114,25 +111,21 @@ using the Swift `Testing` framework (not XCTest).
 
 ## Documentation
 
-- [INTRODUCTION.md](INTRODUCTION.md) — a 27-chapter, book-length introduction to quantum
+- [Introduction.md](Introduction.md) — a 27-chapter, book-length introduction to quantum
   computing (plus a Chapter 0 opener) taught through this app and the SwiftQiskit playgrounds,
   chapter by chapter, from qubits and gates through the named algorithms (Deutsch, Grover, the
   QFT, Shor, teleportation, error correction, the CHSH inequality, ...) and on to noise,
   tomography, and VQE.
-- [Docs/Introduction/](Docs/Introduction) — contains Chapter 0 and the 27 numbered chapters.
+- [Docs/Introductions/](Docs/Introductions) — contains Chapter 0 and the 27 numbered chapters.
 - [Docs/Slides/](Docs/Slides) — Keynote slide decks that accompany the introduction chapters,
   numbered to match them (currently chapters 0 to 6; chapter 1 has no deck, and the
   `01-` deck belongs to Chapter 0).
 - [Docs/Q&A/](<Docs/Q&A>) — more advanced background material, written as answers to questions
   that come up in the chapters (for example, Clifford and non-Clifford gates).
-- [Docs/Tutorial.md](Docs/Tutorial.md) — how to use the app, step by step.
-- [Docs/Help.md](Docs/Help.md) — implementation reference, extension guide, troubleshooting.
-- [Docs/Todo.md](Docs/Todo.md) — status and roadmap.
-- [Docs/TemplatesPlan.md](Docs/TemplatesPlan.md) — design of the Xcode project template.
+- [Tutorial.md](Tutorial.md) — how to use the app, step by step.
+- [Todo.md](Todo.md) — status and roadmap.
 - [Docs/SwiftQiskit as an external SPM.md](<Docs/SwiftQiskit as an external SPM.md>) — record of moving
   from a local package path to a version-tagged remote dependency.
-- [Templates/README.md](Templates/README.md) — an Xcode project template for starting a new
-  quantum-algorithm demo app, prefilled with a worked example.
 - [CLAUDE.md](CLAUDE.md) — guidance for Claude Code working in this repo.
 
 For everything about the simulator itself — the gate set, Dirac notation, tensor products,
@@ -144,7 +137,7 @@ that teach quantum computing algorithm by algorithm are in
 
 ## Status
 
-v1 scope: no persistence, no undo, no drag-and-drop. See [Docs/Todo.md](Docs/Todo.md) for the
+v1 scope: no persistence, no undo, no drag-and-drop. See [Todo.md](Todo.md) for the
 full roadmap.
 
 ---
