@@ -1,23 +1,23 @@
 # SwiftQiskitApp
 
-SwiftQiskitApp contains a large set of introductory documents (see Introduction.md) which
-are illustrated in an iOS/iPadOS/macOS based SwiftQiskitApp and supplemented by a set of Xcode playgrounds contained
-in SwiftQiskitPlaygrounds.
 
-[**SwiftQiskitApp**](https://github.com/SwiftProjectOrganization/SwiftQiskitApp) is a SwiftUI app for building quantum circuits by tapping gates onto a grid (circuit) instead of writing code.
+[**SwiftQiskitApp**](https://github.com/SwiftProjectOrganization/SwiftQiskitApp)  ("the "App") is an iOS/iPadOS/macOS based SwiftUI app for building quantum circuits by tapping gates onto a grid (circuit) instead of writing code.
 
 Place gates, watch the state vector update live, then measure with as many shots as you like and see a histogram of the outcomes. Display the Bloch sphere(s) (final, after each step or in 3D) and a tensor network representation.
 
 It is intended as a "get familiar" tool for playing around with quantum circuits.
 
-[**SwiftQiskitPlaygrounds**](https://github.com/SwiftProjectOrganization/SwiftQiskitPlaygrounds) lets you go further by writing Swift code.
+SwiftQiskitApp also contains a large set of introductory documents (see Introduction.md and Docs/Introductions) which
+are illustrated in the App and supplemented by a set of Xcode playgrounds contained in SwiftQiskitPlaygrounds.
 
-At some point you might want to switch to e.g. Julia's Yao (see reference 5), or Qiskit, Cirq or PennyLane (see references 7 to 9), and potentially run the code on a quantum computer (see [Chapter 0](Docs/Introductions/00-Introduction.md)).
+[**SwiftQiskitPlaygrounds**](https://github.com/SwiftProjectOrganization/SwiftQiskitPlaygrounds) (the "Playgrounds") lets you go further by writing Swift code.
 
-> This app is a thin front end. All quantum simulation — state vectors, gates, measurement —
-> is implemented by the [SwiftQiskit](https://github.com/SwiftProjectOrganization/SwiftQiskit)
-> package; this repo contributes only the UI and a small model that replays placed gates onto a
-> `QuantumCircuit`.
+A next step could be to use a tool such as Claude Code to generate a stand alone application, e.g. from one of the Playgrounds.
+
+Or, at some point you might want to switch to e.g. Julia's Yao (see reference 5), or Qiskit, Cirq or PennyLane (see references 7 to 9), and potentially run the code on a real quantum computer (see [Chapter 0](Docs/Introductions/00-Introduction.md)).
+
+> This app is a thin front end. All quantum simulation — state vectors, gates, measurement — is implemented by the [SwiftQiskit](https://github.com/SwiftProjectOrganization/SwiftQiskit)
+> package; this repo contributes only the UI and a small model that replays placed gates onto a`QuantumCircuit`.
 
 ---
 
@@ -122,7 +122,7 @@ using the Swift `Testing` framework (not XCTest).
 - [Docs/Q&A/](<Docs/Q&A>) — more advanced background material, written as answers to questions
   that come up in the chapters (for example, Clifford and non-Clifford gates).
 - [Tutorial.md](Tutorial.md) — how to use the app, step by step.
-- [Todo.md](Todo.md) — status and roadmap.
+- [Todo.md](Todo.md) — to do roadmap.
 - [CLAUDE.md](CLAUDE.md) — guidance for Claude Code working in this repo.
 
 For everything about the simulator itself — the gate set, Dirac notation, tensor products,

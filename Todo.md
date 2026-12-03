@@ -46,6 +46,7 @@
       app (no Bloch-sphere Display button, an older `CircuitModel`, no measurement-model
       refactor) with no offsetting benefit to keeping two copies in sync. This app is now the
       only SwiftUI front-end for the package.
+- [ ] Create the possibility to run SwiftQiskit derived examples on a real Quantum computer.
 
 ## Known limitations
 
