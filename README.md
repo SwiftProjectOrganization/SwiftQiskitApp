@@ -93,8 +93,7 @@ SwiftQiskitApp/
 ├── Docs/
 │   ├── Introductions/
 │   ├── Slides/
-│   ├── Q&A/
-│   └── SwiftQiskit as an external SPM.md
+│   └── Q&A/
 ├── Introduction.md
 ├── Tutorial.md
 ├── Todo.md
@@ -124,8 +123,6 @@ using the Swift `Testing` framework (not XCTest).
   that come up in the chapters (for example, Clifford and non-Clifford gates).
 - [Tutorial.md](Tutorial.md) — how to use the app, step by step.
 - [Todo.md](Todo.md) — status and roadmap.
-- [Docs/SwiftQiskit as an external SPM.md](<Docs/SwiftQiskit as an external SPM.md>) — record of moving
-  from a local package path to a version-tagged remote dependency.
 - [CLAUDE.md](CLAUDE.md) — guidance for Claude Code working in this repo.
 
 For everything about the simulator itself — the gate set, Dirac notation, tensor products,

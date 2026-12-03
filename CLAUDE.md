@@ -155,11 +155,6 @@ no sales-pitch framing. Applies to prose written for this project: `Introduction
   Markdown file (currently `CliffordGates.md`). Same sober style as the chapters.
 - `Tutorial.md` — how to use the app (build/measure a Bell state, GHZ state, etc.).
 - `Todo.md` — status and roadmap.
-- `Docs/SwiftQiskit as an external SPM.md` — record of replacing the local `../SwiftQiskit` path
-  dependency with a version-tagged remote one (executed), so this app and `SwiftQiskitWalkDemo`
-  can be open in Xcode at the same time; also documents the `SwiftQiskitCore` → `SwiftQiskit`
-  rename and the removal of the package's duplicate `SwiftQiskitGUI` target, both done as part
-  of the same change.
 - `../SwiftQiskit/CLAUDE.md`, `../SwiftQiskit/README.md` — the simulator itself: gate tables,
   Dirac notation. The playground pages live in `../SwiftQiskitPlaygrounds`. Consult these for anything about *what the gates compute*
   rather than *how the app is built*.
